@@ -1,0 +1,1 @@
+Taruh foto asli mitra (.jpg) di sini: apel-fuji, apel-merah, jeruk-santang, jeruk-lokal, mangga-harum-manis, anggur-merah, anggur-hijau, pisang-ambon, pisang-cavendish, semangka, melon, pepaya, buah-naga, alpukat, jambu-kristal. Lalu jalankan: node prisma/data-mitra.js --terapkan, commit, dan deploy.
